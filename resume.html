@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume - Ramya Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">Portfolio</div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="skills.html" class="nav-link">Skills</a></li>
+                <li><a href="projects.html" class="nav-link">Projects</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="resume.html" class="nav-link active">Resume</a></li>
+            </ul>
+            <div class="theme-toggle">
+                <i class="fas fa-moon" id="theme-icon"></i>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Resume Section -->
+    <section class="resume page-section">
+        <div class="container">
+            <div class="resume-header">
+                <img src="PHOTO.jpeg" alt="Ramya.M" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; display: block; margin: 0 auto 15px;">
+                <h1>RAMYA.M</h1>
+                <div class="contact-info">
+                    <span><i class="fas fa-phone"></i> +91 9080408892</span>
+                    <span><i class="fas fa-envelope"></i> ramya.m2024cse@sece.ac.in</span>
+                </div>
+            </div>
+
+            <div class="resume-content">
+                <div class="resume-section">
+                    <h2><i class="fas fa-graduation-cap"></i> EDUCATION</h2>
+                    <div class="education-item">
+                        <div class="edu-header">
+                            <h3>Sri Eshwar College of Engineering</h3>
+                            <span>2024-2028</span>
+                        </div>
+                        <p>B.E CSE | 7.59 CGPA</p>
+                    </div>
+                    <div class="education-item">
+                        <div class="edu-header">
+                            <h3>Nachiar Vidhlayam Matric Hr. Sec School</h3>
+                            <span>2022-2024</span>
+                        </div>
+                        <p>HSC | 79.3%</p>
+                    </div>
+                    <div class="education-item">
+                        <div class="edu-header">
+                            <h3>Nachiar Vidhlayam Matric Hr. Sec School</h3>
+                            <span>2021-2022</span>
+                        </div>
+                        <p>SSLC | 82.2%</p>
+                    </div>
+                </div>
+
+                <div class="resume-section">
+                    <h2><i class="fas fa-project-diagram"></i> PROJECTS</h2>
+                    <div class="project-item">
+                        <h3>VIRTUAL AI STYLIST</h3>
+                        <p>Developed an AI-based fashion recommendation system using Python that suggests outfits based on user preferences, weather, and occasion. Implemented using machine learning, OpenCV for image input, and a Flask web interface for real-time suggestions. Enhanced user experience with personalized styling tips and interactive UI, ideal for fashion tech portfolios.</p>
+                    </div>
+                    <div class="project-item">
+                        <h3>HOME SERVICE <span class="year">2025</span></h3>
+                        <p>Developed a full-stack Home Service Booking Website enabling users to register, log in, and book home service professionals (e.g., plumbers, electricians, cleaners) based on location, availability, and rating. Integrated dynamic service selection, real-time booking status, user feedback system, and profile management for both users and service providers.</p>
+                        <p><strong>Technologies Used:</strong> HTML, CSS, JavaScript, PHP/Python (backend), MySQL, Bootstrap</p>
+                        <p><strong>Highlights:</strong> User-driven service provider selection, rating-based filtering, and real-time status updates for service requests</p>
+                    </div>
+                </div>
+
+                <div class="resume-section">
+                    <h2><i class="fas fa-certificate"></i> CERTIFICATIONS</h2>
+                    <ul>
+                        <li>C Programming | Sololearn</li>
+                        <li>Mastering Data Structures and Algorithm in C and C++ | Udemy</li>
+                    </ul>
+                </div>
+
+                <div class="resume-section">
+                    <h2><i class="fas fa-code"></i> CODING PLATFORMS</h2>
+                    <ul>
+                        <li><strong>Leetcode:</strong> Solved 20+ problems | Global rank: 3,022,304</li>
+                        <li><strong>Skillrack:</strong> Solved 760+ problems | Received 2 certificates</li>
+                        <li><strong>HackerRank:</strong> Problem solver</li>
+                        <li><strong>CodeChef:</strong> Problem Solver</li>
+                    </ul>
+                </div>
+
+                <div class="resume-section">
+                    <h2><i class="fas fa-tools"></i> SKILLS</h2>
+                    <div class="skills-grid">
+                        <div class="skill-group">
+                            <h4>Programming</h4>
+                            <p>C | C++ | Python</p>
+                        </div>
+                        <div class="skill-group">
+                            <h4>Core Concepts</h4>
+                            <p>DS | OOP</p>
+                        </div>
+                        <div class="skill-group">
+                            <h4>Web Technologies</h4>
+                            <p>HTML | CSS</p>
+                        </div>
+                        <div class="skill-group">
+                            <h4>Tools</h4>
+                            <p>VS Code | Canva | Excel | PowerPoint | GitHub</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Simple Chatbot -->
+    <div style="position: fixed; bottom: 20px; right: 20px; z-index: 1000;">
+        <button onclick="toggleChat()" style="width: 60px; height: 60px; background: #2563eb; border: none; border-radius: 50%; color: white; cursor: pointer; font-size: 20px;">💬</button>
+        <div id="chatWindow" style="display: none; position: absolute; bottom: 70px; right: 0; width: 300px; height: 400px; background: white; border: 1px solid #ccc; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
+            <div style="background: #2563eb; color: white; padding: 15px; border-radius: 10px 10px 0 0; display: flex; justify-content: space-between; align-items: center;">
+                <span>Chat with Ramya</span>
+                <button onclick="toggleChat()" style="background: none; border: none; color: white; cursor: pointer; font-size: 18px;">×</button>
+            </div>
+            <div id="messages" style="height: 280px; overflow-y: auto; padding: 10px;">
+                <div style="background: #f0f0f0; padding: 8px; border-radius: 8px; margin-bottom: 10px;">Hi! Ask me about Ramya's projects, skills, or education!</div>
+            </div>
+            <div style="padding: 10px; border-top: 1px solid #eee; display: flex; gap: 5px;">
+                <input type="text" id="userInput" placeholder="Type here..." style="flex: 1; padding: 8px; border: 1px solid #ccc; border-radius: 5px;" onkeypress="if(event.key==='Enter') sendMessage()">
+                <button onclick="sendMessage()" style="background: #2563eb; color: white; border: none; padding: 8px 12px; border-radius: 5px; cursor: pointer;">Send</button>
+            </div>
+        </div>
+    </div>
+    <script>
+        function toggleChat() {
+            const chatWindow = document.getElementById('chatWindow');
+            chatWindow.style.display = chatWindow.style.display === 'none' ? 'block' : 'none';
+        }
+        function sendMessage() {
+            const input = document.getElementById('userInput');
+            const messages = document.getElementById('messages');
+            const message = input.value.trim();
+            if (!message) return;
+            messages.innerHTML += '<div style="text-align: right; margin: 10px 0;"><span style="background: #2563eb; color: white; padding: 8px; border-radius: 8px; display: inline-block;">' + message + '</span></div>';
+            input.value = '';
+            setTimeout(() => {
+                const response = getBotResponse(message);
+                messages.innerHTML += '<div style="margin: 10px 0;"><span style="background: #f0f0f0; padding: 8px; border-radius: 8px; display: inline-block;">' + response + '</span></div>';
+                messages.scrollTop = messages.scrollHeight;
+            }, 500);
+        }
+        function getBotResponse(message) {
+            const msg = message.toLowerCase();
+            if (msg.includes('project')) return 'Ramya has worked on Virtual AI Stylist, Home Service, and Book Summary Generator!';
+            if (msg.includes('skill')) return 'Ramya is skilled in Python, C++, JavaScript, HTML/CSS, and machine learning!';
+            if (msg.includes('education')) return 'Ramya is pursuing B.E in Computer Science at Sri Eshwar College with 7.59 CGPA.';
+            if (msg.includes('contact')) return 'You can reach Ramya at ramya.m2024cse@sece.ac.in or +91 9080408892.';
+            if (msg.includes('hello') || msg.includes('hi')) return 'Hello! Ask me about Ramya projects, skills, education, or contact info!';
+            return 'Ask me about Ramya!';
+        }
+    </script>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Ramya. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
